@@ -24,23 +24,26 @@ _(eeuwige roem)_
 
 
 ## Analyseren 🔍
-*
-*
+
+Ondanks dat ik ziek was, heb ik een poging gedaan. Dit ging lastig, ik heb wel een aantal ideëen bedacht.
+<img width="600" src="https://user-images.githubusercontent.com/112861180/215261898-3248084f-5d39-4e39-9758-0da1610cb662.jpeg">
+
 ## Ontwerpen ✏️
+
+Mijn idee voor deze interacties was dat bij klik op feedforward, de button zou uitschuiven naar rechts. En bij feedback naar links.
+<img width="600" src="https://user-images.githubusercontent.com/112861180/215261893-96208a23-a373-4d3f-a5b9-fef0157a5146.jpeg">
+
+
+## Bouwen 🛠
+
+Ik heb een beetje rondgerommeld in de code. Het lukte me wel om de kleur van een button aan te passen maar ik kreeg het niet voor elkaar om een interactie toe te voegen.
+
+
+## Integreren ⚙
 
 * 
 *
 
-## Bouwen 🛠
-
-*
-*
-
-## Integreren ⚙
-
-*
-*
-
 ## Testen 🩺
-*
+* 
 *
